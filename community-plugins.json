@@ -82622,7 +82622,7 @@
   },
   {
     "id": "vaultguard-secret-shield",
-    "name": "VaultGuard — Secret Masker & Local Encryption",
+    "name": "VaultGuard - Secret Masker & Local Encryption",
     "author": "Ahmet Guldas",
     "description": "Detect and 1-click mask leaked API keys, tokens, and secrets in Markdown notes, plus local AES-256-GCM block encryption.",
     "repo": "ahguldas-byte/obsidian-vaultguard"
